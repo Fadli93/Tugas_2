@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Form Pemesanan Pesawat</title>
+</head>
+<body>
+  <h1>Form Pemesanan Tiket Pesawat</h1>
+  <h3>Informasi Penumpang</h3>
+  <form>
+    <fieldset>
+    <label>Nama Lengkap:<br>
+      <input type="text" name="nama" required>
+    </label>
+    <br><br>
+
+    <label>Nomor Identitas (KTP/Paspor):<br>
+      <input type="tel" name="Masukan Nomor Identitas" required>
+    </label>
+    <br><br>
+    
+    <label for="kelamin">Jenis Kelamin:</label><br>
+    <select id="Kelamin" required>
+      <option value="" disabled selected>Pilih Jenis Kelamin</option>
+      <option value="L">Laki-Laki</option>
+      <option value="p">Perempuan</option>
+    </select>
+
+    <p>
+    <label>Alamat Email:<br>
+      <input type="text" name="Masukan Email" required>
+    </label>
+    <br><br>
+    </p>
+
+    <label>Nomor Telepon:<br>
+      <input type="text" name="Masukan Nomor Telepon" required>
+    </label>
+    <br><br>
+    </fieldset>
+    <fieldset>
+    <h3>Informasi Penerbangan</h3>
+    <label>Bandara Keberangkatan:</label><br>
+    <select name="Bandara Keberangkatan" required>
+      <option value="">-- Bandara --</option>
+      <option value="Jakarta">Jakarta</option>
+      <option value="Bali">Bali</option>
+      <option value="Surabaya">Surabaya</option>
+      <option value="Lombok">Lombok</option>
+    </select><br><br>
+
+    <label>Tujuan:</label><br>
+    <select name="tujuan" required>
+      <option value="">-- Pilih Tujuan --</option>
+      <option value="Soekarno-Hatta">Soekarno-Hatta</option>
+      <option value="Ngurahrai">Ngurahrai</option>
+      <option value="Halim Perdana Kusuma">Halim Perdana Kusuma</option>
+      <option value="BIL">BIL</option>
+    </select><br><br>
+
+    <label>Tanggal Keberangkatan:</label><br>
+    <input type="date" name="tanggal" required><br><br>
+
+    <label>Tanggal Kepulangan(Opsional):</label><br>
+    <input type="date" name="tanggal" required><br><br>
+
+    <label>Jumlah Penumpang:</label><br>
+    <input type="number" name="jumlah" min="1" max="10" required><br><br>
+
+    <label>Kelas Penerbangan:</label><br>
+    <select name="kelas" required>
+      <option value="">-- Pilih Kelas --</option>
+      <option value="Ekonomi">Ekonomi</option>
+      <option value="Bisnis">Bisnis</option>
+      <option value="First">First Class</option>
+    </select><br><br>
+    </fieldset>
+    <fieldset>
+    <h3>Metode Pembayaran</h3>
+    <label>Pilih Metode Pembayaran:</label><br>
+    <select name="Jenis" required>
+      <option value="">-- Pilih Kelas --</option>
+      <option value="Kartu Kredit">Kartu Kredit</option>
+      <option value="Transfer Bank">Transper Bank</option>
+      <option value="E-Wallet(Gopay, OPO dll)">E-Wallet(Gopay, OPO dll)</option>
+    </select><br><br>
+    <button type="submit">Pesan</button>
+    </fieldset>
+  </form>
+</body>
+</html>
+
